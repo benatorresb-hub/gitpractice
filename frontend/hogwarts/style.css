@@ -1,0 +1,60 @@
+
+.hogwarts-image {
+    position: relative;
+    width: 400px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.hogwarts-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.house-highlight {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+
+.hogwarts-image {
+    position: relative;
+    width: 400px;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 8px;
+    transition: box-shadow 0.6s ease;
+}
+
+/* Gryffindor */
+.hogwarts-image.gryffindor {
+    box-shadow: 0 0 25px 5px rgba(180, 35, 35, 0.45);
+}
+
+/* Slytherin */
+.hogwarts-image.slytherin {
+    box-shadow: 0 0 25px 5px rgba(30, 150, 100, 0.45);
+}
+
+/* Ravenclaw */
+.hogwarts-image.ravenclaw {
+    box-shadow: 0 0 25px 5px rgba(50, 100, 200, 0.45);
+}
+
+/* Hufflepuff */
+.hogwarts-image.hufflepuff {
+    box-shadow: 0 0 25px 5px rgba(220, 175, 45, 0.45);
+}
+
+.hogwarts-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hyfBay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>hyfBay</h1>
+        <p>Find the products you are looking for!</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Search Products</h2>
+
+            <label for="searchInput">Search by name:</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a product..."
+            >
+
+            <label for="maxPrice">Maximum price:</label>
+            <input
+                type="number"
+                id="maxPrice"
+                placeholder="Enter maximum price"
+            >
+
+            <label for="minRating">Minimum rating:</label>
+            <select id="minRating">
+                <option value="0">All ratings</option>
+                <option value="2">2 and above</option>
+                <option value="4">4 and above</option>
+                <option value="6">6 and above</option>
+                <option value="8">8 and above</option>
+                <option value="10">10</option>
+            </select>
+
+            <label for="sortPrice">Sort by price:</label>
+            <select id="sortPrice">
+                <option value="default">Default</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+
+            <button id="resetButton">Reset filters</button>
+
+        </section>
+
+        <section>
+            <h2>Available Products</h2>
+            <ul id="products"></ul>
+        </section>
+
+    </main>
+
+    <script src="hyfBayHelpers.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
